@@ -1,6 +1,7 @@
 # MyMicroservices
 
 Gerçek projede kullanılabilecek minimal ama doğru yapılandırılmış bir .NET 8 mikroservis örneği.
+![banner](./baner.jpg)
 
 ## Repo Yapısı
 
